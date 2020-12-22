@@ -2,3 +2,4 @@ This is a solo project created with the main focus towards React for the App Aca
 The following are links to the projects documentation.
 
 ### [Database Schema](https://github.com/RamsesRomeroJr/SkinTnT/wiki/Database-Schema)
+### [MVP Features List](https://github.com/RamsesRomeroJr/SkinTnT/wiki/MVP-Feature-List)
