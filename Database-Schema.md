@@ -8,6 +8,7 @@
 | hashedPassword| bytea | not null|
 | createdAt | date| |
 |updatedAt | date | | 
+
 * hasMany `Bookings` association
 
 ## `Spots`
@@ -21,6 +22,7 @@
 | street | string | not null |
 | state | string | not null | 
 | zipcode | integer | not null |
+
 *hasMany `Openings` association 
 
 ## `Openings`
@@ -31,6 +33,7 @@
 | spotId | integer| not null| 
 | start | date    | |
 | end   | date    | |
+
 *belongsTo `Spots` association
 *belongsTo `Bookings` association
 
@@ -43,4 +46,5 @@
 | openingId | integer | not null|
 | rating| integer | |
 | review | string | |
+
 *belongsTo `Users` association
