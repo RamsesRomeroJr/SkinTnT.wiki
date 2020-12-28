@@ -35,6 +35,7 @@
 | end   | date    | |
 
 *belongsTo `Spots` association
+
 *belongsTo `Bookings` association
 
 ## `Bookings`
