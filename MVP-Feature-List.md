@@ -34,3 +34,10 @@
 
 * Users can leave a review of a spot
 * Users can leave a rating of a spot
+
+## 6. Bonus Features 
+
+---
+
+* User Profile 
+* Messaging
