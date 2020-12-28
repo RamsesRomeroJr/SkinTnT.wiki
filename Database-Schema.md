@@ -1,1 +1,46 @@
- -to be written-
+## `Users`
+---
+| Name | Datatype | Details |
+| ---  | -------- | ------- | 
+| id   | integer  | not null|
+| username | string | not null, unique| 
+| email| string   | not null, unique|
+| hashedPassword| bytea | not null|
+| createdAt | date| |
+|updatedAt | date | | 
+* hasMany `Bookings` association
+
+## `Spots`
+---
+| Name | Datatype | Details |
+| ---  | -------- | ------- | 
+| id   | integer  | not null|
+| name | string | not null, unique| 
+| longitude | decimal   | not null |
+| latitude | decimal | not null|
+| street | string | not null |
+| state | string | not null | 
+| zipcode | integer | not null |
+*hasMany `Openings` association 
+
+## `Openings`
+---
+| Name | Datatype | Details |
+| ---  | -------- | ------- | 
+| id   | integer  | not null|
+| spotId | integer| not null| 
+| start | date    | |
+| end   | date    | |
+*belongsTo `Spots` association
+*belongsTo `Bookings` association
+
+## `Bookings`
+---
+| Name | Datatype | Details |
+| ---  | -------- | ------- | 
+| id   | integer  | not null|
+| userId | integer | not null| 
+| openingId | integer | not null|
+| rating| integer | |
+| review | string | |
+*belongsTo `Users` association
