@@ -1,6 +1,12 @@
 # **MINIMUM VIABLE PRODUCT FEATURES (MVP)**
 
-## 1. Spots
+## 1. Hosting on Heroku
+
+---
+
+#### Hosted on a live link that never sleeps
+
+## . Spots
 
 ---
 
