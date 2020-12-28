@@ -36,7 +36,7 @@
 
 *belongsTo `Spots` association
 
-*belongsTo `Bookings` association
+*hasOne `Bookings` association
 
 ## `Bookings`
 ---
@@ -49,3 +49,5 @@
 | review | string | |
 
 *belongsTo `Users` association
+
+*belongsTo `Openings` association
