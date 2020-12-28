@@ -16,7 +16,7 @@
 | Name | Datatype | Details |
 | ---  | -------- | ------- | 
 | id   | integer  | not null|
-| name | string | not null, unique| 
+| name | string | not null| 
 | longitude | decimal   | not null |
 | latitude | decimal | not null|
 | street | string | not null |
