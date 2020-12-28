@@ -40,4 +40,4 @@
 ---
 
 * User Profile 
-* Messaging
+* Google Map Api
