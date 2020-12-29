@@ -1,3 +1,7 @@
+## `Visual` 
+---
+![database image](database-schema.png)
+
 ## `Users`
 ---
 | Name | Datatype | Details |
