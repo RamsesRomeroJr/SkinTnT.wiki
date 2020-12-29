@@ -35,8 +35,8 @@
 | ---  | -------- | ------- | 
 | id   | integer  | not null|
 | spotId | integer| not null| 
-| start | date    | |
-| end   | date    | |
+| start | date    | not null |
+| end   | date    | not null |
 
 *belongsTo `Spots` association
 
