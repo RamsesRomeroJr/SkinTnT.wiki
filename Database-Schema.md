@@ -49,6 +49,7 @@
 | id   | integer  | not null|
 | userId | integer | not null| 
 | openingId | integer | not null|
+|active | boolean | default: true, not null|
 | rating| integer | |
 | review | string | |
 
