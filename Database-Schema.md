@@ -1,6 +1,6 @@
 ## `Visual` 
 ---
-![database image](database-schema.png)
+![database image](https://github.com/RamsesRomeroJr/SkinTnT/blob/main/database-schema.png)
 
 ## `Users`
 ---
